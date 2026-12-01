@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101426">
+<title>مُلَخَّصي | أول ثانوي</title>
+<style>
+:root{--bg:#0b1020;--panel:#131b31;--panel2:#192440;--text:#f4f6ff;--muted:#aab5d0;--line:#293653;--accent:#9b8cff;--accent2:#57d6c4;--shadow:0 18px 55px #0005}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 85% -10%,#342b68 0,transparent 32%),radial-gradient(circle at 0% 35%,#123b4c 0,transparent 28%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+button,input{font:inherit}.wrap{max-width:1120px;margin:auto;padding:24px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px}.brand{display:flex;align-items:center;gap:12px}.logo{width:48px;height:48px;border-radius:16px;background:linear-gradient(135deg,#9b8cff,#50d9c5);display:grid;place-items:center;color:#101426;font-size:25px;font-weight:bold;box-shadow:0 8px 24px #8d7aff55}.brand h1{font-size:22px;margin:0}.brand p{margin:4px 0 0;color:var(--muted);font-size:12px}.pill,.ghost{border:1px solid var(--line);background:#ffffff0b;color:var(--text);border-radius:13px;padding:10px 13px;cursor:pointer}.hero{border:1px solid #ffffff18;border-radius:28px;padding:28px;background:linear-gradient(115deg,#24234bdf,#142c3be8);box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"✦";position:absolute;left:30px;top:0;font-size:130px;color:#ffffff0b}.eyebrow{color:var(--accent2);font-size:13px;font-weight:bold}.hero h2{font-size:clamp(25px,5vw,40px);margin:12px 0}.hero p{color:#c2cbe0;line-height:1.9;max-width:680px;margin:0}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.stat{background:#ffffff10;border:1px solid #ffffff15;padding:10px 14px;border-radius:14px;font-size:13px}.stat b{color:white;font-size:17px;margin-left:5px}
+.searchrow{display:flex;gap:10px;margin:24px 0 16px}.search{flex:1;min-width:0;background:var(--panel);border:1px solid var(--line);color:var(--text);border-radius:15px;padding:15px 17px;outline:none}.search:focus{border-color:var(--accent)}.filters{display:flex;gap:8px;overflow:auto;padding-bottom:8px;margin-bottom:18px}.filter{white-space:nowrap;border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:30px;padding:9px 15px;cursor:pointer}.filter.active{background:var(--accent);border-color:var(--accent);color:#11152a;font-weight:bold}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.subject{background:linear-gradient(145deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:20px;padding:18px;text-align:right;color:var(--text);cursor:pointer;transition:.2s;min-height:150px}.subject:hover{transform:translateY(-3px);border-color:#8f82ff}.subject .emoji{font-size:27px}.subject h3{margin:12px 0 6px;font-size:17px}.subject p{margin:0;color:var(--muted);font-size:12px;line-height:1.7}.tag{display:inline-block;margin-top:13px;color:var(--accent2);font-size:11px}
+.content{display:none;margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px}.content.show{display:block}.contenthead{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.content h2{margin:0;font-size:24px}.back{background:#ffffff10;color:var(--text);border:1px solid var(--line);border-radius:12px;padding:9px 13px;cursor:pointer}.unit{margin-top:18px;border:1px solid var(--line);border-radius:16px;overflow:hidden}.unithead{padding:14px 16px;background:#ffffff08;font-weight:bold;color:var(--accent2)}.lesson{padding:16px;border-top:1px solid var(--line);line-height:1.9}.lesson h4{margin:0 0 8px;font-size:16px;color:var(--text)}.lesson p{margin:5px 0;color:#d2d9ea;font-size:14px}.lesson ul{margin:7px 0;padding-right:20px;color:#d2d9ea;font-size:14px}.note{border-right:3px solid var(--accent);background:#9b8cff12;padding:10px 12px;border-radius:8px;color:#e5e1ff!important;margin-top:10px!important}.empty{text-align:center;color:var(--muted);padding:35px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 10px;line-height:1.8}.modal{display:none;position:fixed;inset:0;background:#050816dd;z-index:5;padding:18px;overflow:auto}.modal.show{display:grid;place-items:center}.modalbox{max-width:600px;width:100%;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:22px}.q{font-size:18px;line-height:1.8}.answers{display:grid;gap:9px;margin:16px 0}.answers button{padding:13px;text-align:right;background:var(--panel2);border:1px solid var(--line);color:var(--text);border-radius:12px;cursor:pointer}.answers button.correct{border-color:#57d6c4;background:#57d6c422}.answers button.wrong{border-color:#ff7979;background:#ff797922}.small{font-size:12px;color:var(--muted)}
+@media(max-width:600px){.wrap{padding:15px}.hero{padding:22px}.top{align-items:flex-start}.top .pill{font-size:12px}.searchrow{flex-direction:column}.content{padding:16px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="logo">م</div><div><h1>مُلَخَّصي</h1><p>رفيق مذاكرتك • الصف الأول الثانوي</p></div></div>
+ <button class="pill" id="themeBtn">☀️ تغيير المظهر</button>
+</header>
+<section class="hero">
+ <div class="eyebrow">منصة مذاكرة تفاعلية</div>
+ <h2>رتّب مذاكرتك، وافهمها بسهولة.</h2>
+ <p>ملخصات مركّزة للمفاهيم الأساسية، تعريفات وقوانين ونقاط للمراجعة، مع اختبار سريع يساعدك تتأكد من فهمك.</p>
+ <div class="stats"><div class="stat"><b id="subjectCount">12</b> مادة</div><div class="stat"><b>بحث</b> داخل الملخصات</div><div class="stat"><b>اختبر</b> معلوماتك</div></div>
+</section>
+<div class="searchrow">
+ <input id="search" class="search" placeholder="ابحث عن مادة أو مفهوم أو درس..." aria-label="بحث">
+ <button class="ghost" id="quizBtn">✦ اختبار سريع</button>
+</div>
+<div class="filters" id="filters">
+ <button class="filter active" data-cat="الكل">الكل</button>
+ <button class="filter" data-cat="علمي">المواد العلمية</button>
+ <button class="filter" data-cat="لغات">اللغات</button>
+ <button class="filter" data-cat="إنساني">المواد الإنسانية</button>
+ <button class="filter" data-cat="مهاري">المهارات والتقنية</button>
+</div>
+<div class="grid" id="grid"></div>
+<section class="content" id="content">
+ <div class="contenthead"><h2 id="subjectTitle"></h2><button class="back" id="backBtn">← جميع المواد</button></div>
+ <div id="lessons"></div>
+</section>
+<div class="footer">مُلَخَّصي © 2026 — محتوى للمراجعة والفهم، وليس بديلاً عن الكتاب المدرسي أو شرح المعلم.<br>قد تختلف المواد والوحدات بحسب الخطة الدراسية والفصل والطبعة المعتمدة في مدرستك.</div>
+</div>
+<div class="modal" id="quizModal"><div class="modalbox"><div class="contenthead"><h2>اختبر معلوماتك</h2><button class="back" id="closeQuiz">إغلاق ✕</button></div><p class="small" id="qProgress"></p><div class="q" id="question"></div><div class="answers" id="answers"></div><p id="feedback" class="small"></p><button class="pill" id="nextQ" style="display:none">السؤال التالي ←</button></div></div>
+<script>
+const subjects=[
+{n:"الكيمياء",e:"⚗️",c:"علمي",d:"المادة والتغيرات والذرات والروابط",units:[
+["المادة وخواصها",[
+["ما الكيمياء؟","الكيمياء علم يدرس المادة وخواصها وتركيبها والتغيرات التي تطرأ عليها.","المادة: كل ما له كتلة ويشغل حيزًا من الفراغ. من خواصها الفيزيائية الكثافة ودرجة الانصهار، أما الخواص الكيميائية فتصف قدرة المادة على التفاعل."],
+["التغيرات الفيزيائية والكيميائية","التغير الفيزيائي لا ينتج مادة جديدة، أما التغير الكيميائي فينتج مواد جديدة.","انصهار الثلج تغير فيزيائي؛ احتراق الورق تغير كيميائي. من دلائل التفاعل: تكون غاز أو راسب أو تغير في الطاقة أو اللون، ولا تكفي علامة واحدة وحدها دائمًا للحكم."]
+]],
+["الذرات والعناصر",[
+["تركيب الذرة","تتكون الذرة من نواة تحتوي بروتونات ونيوترونات، وتوجد الإلكترونات حول النواة.","البروتون موجب الشحنة، النيوترون متعادل، والإلكترون سالب. العدد الذري يساوي عدد البروتونات، وفي الذرة المتعادلة يساوي عدد الإلكترونات."],
+["النظائر والكتلة الذرية","النظائر ذرات للعنصر نفسه لها عدد البروتونات نفسه وتختلف في عدد النيوترونات.","العدد الكتلي = عدد البروتونات + عدد النيوترونات. الكتلة الذرية في الجدول الدوري متوسط كتل نظائر العنصر وفق نسب وجودها."]
+]],
+["المخاليط والمحاليل",[
+["المخاليط","المخلوط اتحاد مادتين أو أكثر دون اتحاد كيميائي، وتحتفظ مكوناته بخواصها.","المخلوط المتجانس له تركيب موحد مثل محلول الملح، وغير المتجانس لا يكون موحدًا مثل الزيت والماء. يمكن فصل المخاليط بطرائق فيزيائية."],
+["طرائق فصل المخاليط","تُختار طريقة الفصل وفق اختلاف خاصية فيزيائية بين المكونات.","الترشيح يفصل صلبًا غير ذائب عن سائل، والتقطير يعتمد على اختلاف درجات الغليان، والتبخير يفصل مادة صلبة ذائبة، والمغناطيس يفصل المواد المغناطيسية، والكروماتوغرافيا تفصل مكونات الأصباغ."]
+]],
+["الروابط والتفاعلات",[
+["الروابط الكيميائية","تتكون الروابط نتيجة تفاعلات إلكترونات التكافؤ بين الذرات.","الرابطة الأيونية تنتج عن انتقال إلكترونات وتكون أيونات متجاذبة، والتساهمية تنتج عن مشاركة الذرات بالإلكترونات. الصيغة الكيميائية توضح نوع الذرات وعددها."],
+["المعادلات الكيميائية","المعادلة تمثل المواد المتفاعلة والناتجة في التفاعل.","يجب موازنة المعادلة بتحقيق تساوي عدد ذرات كل عنصر في الطرفين؛ نغيّر المعاملات أمام الصيغ ولا نغيّر الأرقام السفلية داخل الصيغة."]
+]]]},
+{n:"الفيزياء",e:"🪐",c:"علمي",d:"القياس والحركة والقوى والطاقة",units:[
+["القياس والتمثيل",[
+["الكميات والوحدات","القياس مقارنة كمية مجهولة بوحدة معيارية متفق عليها.","من وحدات النظام الدولي: المتر للطول، الكيلوغرام للكتلة، الثانية للزمن. الكميات المتجهة لها مقدار واتجاه، والقياسية لها مقدار فقط."],
+["الدقة والضبط","الدقة تقارب القياس من القيمة المقبولة، والضبط تقارب القياسات المتكررة بعضها من بعض.","يقل الخطأ باختيار أداة مناسبة وقراءة التدريج بشكل صحيح وتكرار القياس."]
+]],
+["الحركة",[
+["الموقع والإزاحة والمسافة","المسافة طول المسار الكلي، والإزاحة التغير في الموقع مع اتجاه.","السرعة المتوسطة = المسافة الكلية ÷ الزمن الكلي. السرعة المتجهة المتوسطة = الإزاحة ÷ الزمن."],
+["التسارع","التسارع معدل تغير السرعة المتجهة بالنسبة للزمن.","التسارع = (السرعة النهائية − الابتدائية) ÷ الزمن. وحدته م/ث²."]
+]],
+["القوى والطاقة",[
+["قوانين نيوتن","تصف قوانين نيوتن العلاقة بين القوة والحركة.","الأول: القصور الذاتي. الثاني: محصلة القوة = الكتلة × التسارع. الثالث: لكل فعل رد فعل مساوٍ له في المقدار ومعاكس له في الاتجاه ويؤثران في جسمين مختلفين."],
+["الشغل والطاقة","يحدث الشغل عندما تؤثر قوة في جسم وتحركه مسافة في اتجاه القوة.","الشغل = القوة × الإزاحة في اتجاه القوة. الطاقة لا تفنى ولا تستحدث في نظام معزول، لكنها تتحول من شكل إلى آخر."]
+]]]},
+{n:"الأحياء",e:"🧬",c:"علمي",d:"الحياة والخلايا والتنوع الحيوي",units:[
+["أساسيات علم الأحياء",[
+["خصائص الحياة","تتميز الكائنات الحية بالتنظيم والنمو والتكاثر والاستجابة للمؤثرات والحاجة إلى الطاقة.","تُدرس الحياة بمستويات تنظيم تبدأ بالجزيئات والعضيات والخلايا ثم الأنسجة والأعضاء والأجهزة والكائن الحي والجماعة الحيوية والمجتمع والنظام البيئي."],
+["المنهج العلمي","طريقة منظمة للإجابة عن الأسئلة بالاعتماد على الملاحظة والاختبار والأدلة.","تحديد المشكلة، وضع فرضية قابلة للاختبار، تصميم تجربة مضبوطة، جمع البيانات وتحليلها، ثم الاستنتاج. الارتباط لا يثبت وحده السببية."]
+]],
+["الخلية",[
+["نظرية الخلية","تنص على أن جميع المخلوقات الحية تتكون من خلية أو أكثر، والخلية وحدة البناء والوظيفة.","الخلايا بدائية النوى لا تحتوي نواة محاطة بغشاء، وحقيقية النوى تحتوي نواة وعضيات. الغشاء البلازمي ينظم مرور المواد."],
+["العضيات","لكل عضية وظيفة تسهم في بقاء الخلية.","النواة تحفظ المادة الوراثية، الميتوكندريا تنتج معظم ATP بالتنفس الخلوي، الريبوسومات تصنع البروتين، والبلاستيدات الخضراء تقوم بالبناء الضوئي في الخلايا النباتية."]
+]],
+["الوراثة والتنوع",[
+["المادة الوراثية","DNA يحمل المعلومات الوراثية التي توجه بناء البروتينات ووظائف الخلية.","الجين جزء من DNA، والكروموسوم تركيب يحتوي DNA وبروتينات. تنتقل الصفات الوراثية عبر الجينات."],
+["التصنيف والتنوع","يساعد التصنيف على تنظيم الكائنات الحية ودراسة علاقاتها.","تستخدم صفات مشتركة وأدلة وراثية لتحديد القرابة. الاسم العلمي يتكون عادة من اسم الجنس واسم النوع."]
+]]]},
+{n:"الرياضيات",e:"📐",c:"علمي",d:"الأعداد والجبر والهندسة والدوال",units:[
+["الأعداد والجبر",[
+["الأعداد الحقيقية","تشمل الأعداد النسبية وغير النسبية، ويمكن تمثيلها على خط الأعداد.","الأعداد النسبية يمكن كتابتها على صورة كسر a/b حيث b لا يساوي صفرًا. الجذر التربيعي لعدد موجب ليس مربعًا كاملًا يكون غير نسبي."],
+["المعادلات الخطية","المعادلة جملة رياضية تتساوى فيها عبارتان، وحلها قيمة تحقق المساواة.","حافظ على توازن طرفي المعادلة بإجراء العملية نفسها على الطرفين. عند التوزيع: a(b+c)=ab+ac."]
+]],
+["الدوال والتمثيل",[
+["مفهوم الدالة","الدالة علاقة تربط كل مدخل بقيمة مخرجة واحدة فقط.","المجال مجموعة المدخلات، والمدى مجموعة المخرجات. يمكن تمثيل الدالة بجدول أو مخطط أو معادلة أو رسم بياني."],
+["الميل","يمثل الميل معدل التغير بين متغيرين في خط مستقيم.","الميل = (ص₂−ص₁) ÷ (س₂−س₁)، بشرط اختلاف قيمتي س. الموجب يصعد من اليسار لليمين، والسالب يهبط."]
+]],
+["الهندسة والقياس",[
+["الزوايا والمستقيمات","تقاس الزاوية بالدرجات، ومجموع الزوايا حول نقطة 360° وعلى خط مستقيم 180°.","الزاويتان المتقابلتان بالرأس متساويتان. الزاويتان المتتامتان مجموعهما 90° والمتكاملتان مجموعهما 180°."],
+["المثلثات","مجموع قياسات الزوايا الداخلية لأي مثلث 180°.","مساحة المثلث = ½ × القاعدة × الارتفاع. نظرية فيثاغورس في المثلث القائم: a²+b²=c²، حيث c الوتر."]
+]]]},
+{n:"الكفايات اللغوية",e:"📚",c:"لغات",d:"القراءة والكتابة والنحو والتواصل",units:[
+["القراءة والفهم",[
+["استراتيجيات القراءة","تبدأ القراءة الفاعلة بتحديد الهدف واستطلاع النص ثم القراءة المركزة.","حدّد الفكرة الرئيسة، والأفكار الداعمة، ومعاني المفردات من السياق، وميّز بين الحقيقة والرأي والاستنتاج."],
+["التلخيص","التلخيص إعادة صياغة الأفكار الرئيسة باختصار وأمانة.","احذف التكرار والتفاصيل الثانوية، واحتفظ بالفكرة الأساسية، واكتب بأسلوبك دون تغيير معنى النص."]
+]],
+["الكتابة والتواصل",[
+["بناء الفقرة","تتكون الفقرة الجيدة من فكرة رئيسة وتفاصيل داعمة وخاتمة مناسبة.","رتّب الأفكار منطقيًا، واستخدم روابط مناسبة، وراجع الإملاء وعلامات الترقيم قبل التسليم."],
+["التواصل الشفهي","التواصل الفعال يجمع وضوح الرسالة وحسن الاستماع واحترام المتحدث.","من مهاراته تنظيم الأفكار، ونبرة صوت مناسبة، والتواصل البصري الملائم، وطرح أسئلة مرتبطة بالموضوع."]
+]],
+["قواعد لغوية",[
+["الجملة الاسمية والفعلية","الجملة الاسمية تبدأ غالبًا باسم وتتكون من مبتدأ وخبر، والفعلية تبدأ بفعل.","المبتدأ والخبر مرفوعان في الأصل. الفعل والفاعل ركنان أساسيان في الجملة الفعلية، وقد يأتي المفعول به منصوبًا."]
+]]]},
+{n:"اللغة الإنجليزية",e:"🌍",c:"لغات",d:"Vocabulary • Grammar • Reading • Writing",units:[
+["Grammar",[
+["Present Simple","يستخدم المضارع البسيط للعادات والحقائق والأحداث المتكررة.","I/You/We/They + base verb. He/She/It + verb-s غالبًا. النفي: do not أو does not + base verb."],
+["Present Continuous","يستخدم لحدث يحدث الآن أو لفترة مؤقتة.","am/is/are + verb-ing. مثال: She is studying now. لا نضيف s للفعل بعد am/is/are."]
+]],
+["Reading & Writing",[
+["Reading skills","اقرأ العنوان، وتوقع الموضوع، ثم ابحث عن الفكرة الرئيسة والتفاصيل.","Skimming: قراءة سريعة للفكرة العامة. Scanning: البحث عن معلومة محددة. استخدم سياق الجملة لفهم المفردات."],
+["Writing a paragraph","الفقرة تتضمن topic sentence ثم supporting details ثم concluding sentence.","استخدم أدوات الربط مثل first, also, because, however. راجع الحروف الكبيرة والنقطة وترتيب الكلمات."]
+]],
+["Vocabulary",[
+["Word families","قد تتغير وظيفة الكلمة بإضافة لاحقة أو تغيير صورتها.","مثال: teach (verb), teacher (noun), useful (adjective), carefully (adverb). تعلّم الكلمة داخل جملة يساعد على تذكرها."]
+]]]},
+{n:"الدراسات الإسلامية",e:"🕌",c:"إنساني",d:"العقيدة والعبادات والقيم الإسلامية",units:[
+["العقيدة",[
+["التوحيد","إفراد الله تعالى بما يختص به من الربوبية والألوهية والأسماء والصفات.","توحيد الربوبية: الإقرار بأن الله الخالق والمالك والمدبر. توحيد الألوهية: إفراد الله بالعبادة. توحيد الأسماء والصفات: إثبات ما أثبته الله لنفسه بلا تحريف ولا تمثيل."],
+["الإيمان","الإيمان بالله وملائكته وكتبه ورسله واليوم الآخر والقدر خيره وشره.","أركان الإيمان ستة، ويظهر أثر الإيمان في السلوك والعمل الصالح."]
+]],
+["العبادات والقيم",[
+["الطهارة والصلاة","الطهارة شرط لصحة الصلاة، والصلاة عبادة ذات أقوال وأفعال معلومة.","تعلّم شروط الصلاة وأركانها وواجباتها من الكتاب المعتمد، ولا تخلط بين الركن والواجب والسنة."],
+["الأخلاق الإسلامية","تقوم الأخلاق الإسلامية على الصدق والأمانة والعدل والرحمة والإحسان.","تظهر الأخلاق في التعامل مع الأسرة والمجتمع، وحفظ الحقوق، والوفاء بالعهود، واحترام الآخرين."]
+]]]},
+{n:"التفكير الناقد",e:"🧠",c:"مهاري",d:"الحجة والاستدلال وكشف المغالطات",units:[
+["التفكير والحوار",[
+["التفكير الناقد","تفكير منظم يفحص الادعاءات والأدلة قبل إصدار الحكم.","اسأل: ما الادعاء؟ ما الدليل؟ هل المصدر موثوق؟ هل توجد تفسيرات بديلة؟ ميّز بين الرأي والحقيقة."],
+["الحوار","تبادل الأفكار باحترام بهدف الفهم والوصول إلى نتائج أوضح.","استمع دون مقاطعة، وناقش الفكرة لا الشخص، واطلب توضيح المصطلحات، واستند إلى أدلة."]
+]],
+["الحجج والاستدلال",[
+["الحجة","تتكون الحجة من ادعاء وأسباب أو أدلة تدعمه.","قوة الحجة تعتمد على صلة الدليل بالادعاء وموثوقيته وكفايته. كثرة الأدلة لا تعني قوتها إذا كانت ضعيفة."],
+["الاستدلال","الاستنباط ينتقل من قاعدة عامة إلى حالة خاصة، والاستقراء ينتقل من ملاحظات جزئية إلى تعميم.","الاستنتاج الاستقرائي احتمالي قابل للمراجعة، أما الاستنباط الصحيح فيلزم عن مقدماته إذا كانت صحيحة وبنيته سليمة."]
+]]]},
+{n:"التقنية الرقمية",e:"💻",c:"مهاري",d:"الحاسب والبيانات والأمن الرقمي",units:[
+["أساسيات التقنية",[
+["البيانات والمعلومات","البيانات حقائق خام، والمعلومات بيانات عولجت فأصبحت ذات معنى.","تعالج الحواسيب البيانات باستخدام وحدات الإدخال والمعالجة والإخراج والتخزين. البرمجيات توجه عمل الأجهزة."],
+["الشبكات والإنترنت","الشبكة تربط أجهزة لتبادل البيانات والموارد.","الإنترنت شبكة عالمية، والويب خدمة تعمل عبر الإنترنت. عنوان URL يحدد موقع مورد على الويب."]
+]],
+["الأمن الرقمي",[
+["حماية الحسابات","الأمن الرقمي يحمي الأجهزة والبيانات والهوية من الوصول غير المصرح به.","استخدم كلمة مرور قوية وفريدة، وفعل المصادقة متعددة العوامل، ولا تشارك رموز التحقق، وتحقق من الروابط والمرسل."],
+["الخصوصية والمواطنة الرقمية","المواطنة الرقمية استخدام مسؤول وآمن وأخلاقي للتقنية.","فكر قبل النشر، واحترم حقوق الملكية الفكرية، ولا تنشر بيانات شخصية أو صور الآخرين دون إذن."]
+]]]},
+{n:"الدراسات الاجتماعية",e:"🗺️",c:"إنساني",d:"الجغرافيا والتاريخ والمواطنة",units:[
+["الجغرافيا",[
+["الموقع والخرائط","تساعد الخرائط على تمثيل سطح الأرض وفهم توزيع الظواهر.","مقياس الرسم يربط المسافة على الخريطة بالمسافة الحقيقية. الاتجاهات الأصلية: الشمال والجنوب والشرق والغرب."],
+["البيئة والموارد","الموارد الطبيعية عناصر من البيئة ينتفع بها الإنسان.","تُصنف إلى متجددة وغير متجددة بحسب قدرتها على التجدد. ترشيد الاستهلاك والمحافظة على البيئة يدعمان الاستدامة."]
+]],
+["التاريخ والمواطنة",[
+["دراسة التاريخ","يدرس التاريخ أحداث الماضي لفهم تطور المجتمعات.","المصدر الأولي من زمن الحدث أو شاهد عليه، والثانوي يفسر الحدث اعتمادًا على مصادر أخرى. قارن المصادر وتحقق من سياقها."],
+["المواطنة والمسؤولية","المواطنة حقوق وواجبات ومشاركة مسؤولة في المجتمع.","من صورها احترام الأنظمة، والمحافظة على الممتلكات العامة، وخدمة المجتمع، واحترام التنوع."]
+]]]},
+{n:"التربية الصحية والبدنية",e:"🏃",c:"مهاري",d:"الصحة واللياقة والسلامة",units:[
+["الصحة واللياقة",[
+["اللياقة البدنية","اللياقة قدرة الجسم على أداء الأنشطة اليومية بكفاءة.","من عناصرها التحمل الدوري التنفسي، والقوة العضلية، والتحمل العضلي، والمرونة، وتركيب الجسم. تتطور بالممارسة المنتظمة المناسبة."],
+["التغذية المتوازنة","التغذية المتوازنة توفر الطاقة والعناصر اللازمة للنمو ووظائف الجسم.","نوّع الغذاء، واشرب الماء، ووازن بين مجموعات الطعام، ولا تعتمد على صنف واحد."]
+]],
+["السلامة",[
+["السلامة أثناء النشاط","الإحماء والتهدئة واتباع تعليمات السلامة تقلل احتمالات الإصابة.","اختر نشاطًا مناسبًا لقدرتك، واستخدم الأدوات بطريقة صحيحة، وتوقف عند الشعور بألم أو دوار وأخبر المسؤول."]
+]]]},
+{n:"القرآن الكريم والتفسير",e:"📖",c:"إنساني",d:"التلاوة والتدبر ومعاني الآيات",units:[
+["التلاوة والتدبر",[
+["آداب التلاوة","من آداب تلاوة القرآن الإخلاص والتدبر والإنصات واحترام المصحف.","احرص على القراءة الصحيحة وفق أحكام التجويد التي درستها، وارجع إلى معلمك في ضبط النطق."],
+["فهم التفسير","التفسير بيان معاني الآيات وما ترشد إليه.","لفهم الآيات ارجع إلى تفسير موثوق، وانتبه إلى سياق الآيات ومعاني المفردات وأسباب النزول عند ورودها."]
+]]]}
+];
+const quiz=[
+{q:"أي طريقة تفصل صلبًا غير ذائب عن سائل؟",a:["التقطير","الترشيح","الكروماتوغرافيا"],c:1,why:"الترشيح يحتجز الجسيمات الصلبة غير الذائبة ويسمح بمرور السائل."},
+{q:"ما وحدة قياس القوة في النظام الدولي؟",a:["النيوتن","الجول","المتر"],c:0,why:"تقاس القوة بالنيوتن."},
+{q:"ما العضية المسؤولة عن إنتاج معظم ATP في الخلية؟",a:["الريبوسوم","النواة","الميتوكندريا"],c:2,why:"تنتج الميتوكندريا معظم ATP خلال التنفس الخلوي."},
+{q:"مجموع زوايا المثلث يساوي؟",a:["90°","180°","360°"],c:1,why:"مجموع الزوايا الداخلية لأي مثلث يساوي 180 درجة."},
+{q:"أي مما يلي يعد تغيرًا كيميائيًا؟",a:["انصهار الثلج","تقطيع الورق","احتراق الخشب"],c:2,why:"الاحتراق ينتج مواد جديدة، لذلك يعد تغيرًا كيميائيًا."},
+{q:"في Present Simple مع He نستخدم غالبًا:",a:["الفعل مع s","الفعل مع ing","am + الفعل"],c:0,why:"مع he/she/it نضيف s أو es للفعل غالبًا في الإثبات."}
+];
+let activeCat="الكل",activeSubject=null,qi=0,score=0;
+const grid=document.getElementById("grid"),content=document.getElementById("content"),search=document.getElementById("search");
+function render(){
+ const term=search.value.trim().toLowerCase();
+ const list=subjects.filter(s=>(activeCat==="الكل"||s.c===activeCat)&&(!term||(s.n+" "+s.d+" "+JSON.stringify(s.units)).toLowerCase().includes(term)));
+ grid.innerHTML=list.map(s=>`<button class="subject" data-name="${s.n}"><div class="emoji">${s.e}</div><h3>${s.n}</h3><p>${s.d}</p><span class="tag">${s.units.length} محاور للمراجعة ←</span></button>`).join("")||'<div class="empty">لا توجد نتائج مطابقة. جرّب كلمة أخرى.</div>';
+ grid.querySelectorAll(".subject").forEach(b=>b.onclick=()=>openSubject(b.dataset.name));
+ document.getElementById("subjectCount").textContent=subjects.length;
+}
+function openSubject(name){
+ activeSubject=subjects.find(s=>s.n===name);if(!activeSubject)return;
+ document.getElementById("subjectTitle").textContent=activeSubject.e+" "+activeSubject.n;
+ document.getElementById("lessons").innerHTML=activeSubject.units.map((u,i)=>`<div class="unit"><div class="unithead">المحور ${i+1}: ${u[0]}</div>${u[1].map(l=>`<article class="lesson"><h4>${l[0]}</h4><p><b>الخلاصة:</b> ${l[1]}</p><p>${l[2]}</p></article>`).join("")}</div>`).join("");
+ content.classList.add("show");content.scrollIntoView({behavior:"smooth",block:"start"});
+}
+document.getElementById("backBtn").onclick=()=>{content.classList.remove("show");window.scrollTo({top:0,behavior:"smooth"})};
+search.addEventListener("input",render);
+document.querySelectorAll(".filter").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));b.classList.add("active");activeCat=b.dataset.cat;render()});
+document.getElementById("themeBtn").onclick=()=>{document.body.classList.toggle("light");const light=document.body.classList.contains("light");document.body.style.setProperty("--bg",light?"#f1f3fb":"#0b1020");document.body.style.setProperty("--panel",light?"#ffffff":"#131b31");document.body.style.setProperty("--panel2",light?"#edf0fa":"#192440");document.body.style.setProperty("--text",light?"#18213a":"#f4f6ff");document.body.style.setProperty("--muted",light?"#65708b":"#aab5d0");document.body.style.setProperty("--line",light?"#d8deed":"#293653");document.body.style.background=light?"#f1f3fb":"";document.getElementById("themeBtn").textContent=light?"🌙 الوضع الداكن":"☀️ تغيير المظهر"};
+const modal=document.getElementById("quizModal");
+function startQuiz(){qi=0;score=0;modal.classList.add("show");showQ()}
+function showQ(){const q=quiz[qi];document.getElementById("qProgress").textContent=`السؤال ${qi+1} من ${quiz.length} • النتيجة ${score}`;document.getElementById("question").textContent=q.q;document.getElementById("feedback").textContent="";document.getElementById("nextQ").style.display="none";document.getElementById("nextQ").textContent=qi===quiz.length-1?"عرض النتيجة":"السؤال التالي ←";document.getElementById("answers").innerHTML=q.a.map((a,i)=>`<button data-i="${i}">${a}</button>`).join("");document.querySelectorAll(".answers button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".answers button").forEach(x=>x.disabled=true);const ok=Number(b.dataset.i)===q.c;if(ok){score++;b.classList.add("correct")}else{b.classList.add("wrong");document.querySelectorAll(".answers button")[q.c].classList.add("correct")}document.getElementById("feedback").textContent=(ok?"إجابة صحيحة! ":"ليست صحيحة. ")+q.why;document.getElementById("nextQ").style.display="inline-block"})}
+document.getElementById("quizBtn").onclick=startQuiz;document.getElementById("closeQuiz").onclick=()=>modal.classList.remove("show");document.getElementById("nextQ").onclick=()=>{if(qi<quiz.length-1){qi++;showQ()}else{document.getElementById("qProgress").textContent="اكتمل الاختبار";document.getElementById("question").textContent=`نتيجتك ${score} من ${quiz.length}`;document.getElementById("answers").innerHTML="";document.getElementById("feedback").textContent=score>=5?"ممتاز! واصل المراجعة.":"راجع الملخصات وحاول مرة أخرى.";document.getElementById("nextQ").textContent="إعادة الاختبار";document.getElementById("nextQ").onclick=startQuiz}};
+render();
+</script>
+</body></html>
